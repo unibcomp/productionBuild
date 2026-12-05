@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.901e3e5c.css",
-    "main.js": "/static/js/main.d3e7756a.js",
+    "main.css": "/static/css/main.3c1b3795.css",
+    "main.js": "/static/js/main.90c2192e.js",
     "static/media/car.mp4": "/static/media/car.d8aa0ab5b035de226280.mp4",
     "static/media/fin.jpeg": "/static/media/fin.58e1e08b6809870d6377.jpeg",
     "static/media/3img.jpeg": "/static/media/3img.89fa4e50874b04737a54.jpeg",
@@ -16,14 +16,15 @@
     "static/media/bankingapi.jpg": "/static/media/bankingapi.7937c3f4c810eb585c93.jpg",
     "static/media/healthcare.jpg": "/static/media/healthcare.da7315c4e07b8c5e3c54.jpg",
     "static/media/automation.jpg": "/static/media/automation.e668efb8b29bf0513c72.jpg",
+    "static/media/hrms.jpeg": "/static/media/hrms.0edb8019b601f0c14cf5.jpeg",
     "static/media/logo.png": "/static/media/logo.14629bd07c0dd2076565.png",
     "static/media/verification.png": "/static/media/verification.dfb101976b352ffbe3af.png",
     "index.html": "/index.html",
-    "main.901e3e5c.css.map": "/static/css/main.901e3e5c.css.map",
-    "main.d3e7756a.js.map": "/static/js/main.d3e7756a.js.map"
+    "main.3c1b3795.css.map": "/static/css/main.3c1b3795.css.map",
+    "main.90c2192e.js.map": "/static/js/main.90c2192e.js.map"
   },
   "entrypoints": [
-    "static/css/main.901e3e5c.css",
-    "static/js/main.d3e7756a.js"
+    "static/css/main.3c1b3795.css",
+    "static/js/main.90c2192e.js"
   ]
 }
